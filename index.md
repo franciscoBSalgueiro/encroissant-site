@@ -42,7 +42,7 @@ features:
 </section>
 
 <figure :class="$style.showcase">
-	<img src="/showcase.webp" alt="Board" width="1550" />
+	<img src="/showcase.webp" alt="Stockfish, Leela Chess Zero, and Komodo analyzing the same position in En Croissant" width="3124" height="1828" />
 	<figcaption>
 		En Croissant's analysis screen
 	</figcaption>
